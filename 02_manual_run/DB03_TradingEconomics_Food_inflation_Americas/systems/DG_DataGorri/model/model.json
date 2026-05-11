@@ -1,0 +1,39 @@
+{
+    "tables": [
+        {
+            "tableIndex": 0,
+            "isRepetitive": true,
+            "toScrape": [
+                {
+                    "type": "Text",
+                    "col_index": 0,
+                    "label": "COUNTRY"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 1,
+                    "label": "LAST"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 2,
+                    "label": "PREVIOUS"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 3,
+                    "label": "REFERENCE"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 4,
+                    "label": "UNIT"
+                }
+            ]
+        }
+    ],
+    "lists": [],
+    "url": "https://tradingeconomics.com/country-list/food-inflation?continent=america",
+    "timestamp": 1777728881.7219634,
+    "datetime": "2026-05-02 15:34:41"
+}

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "sample_url": "https://data.bls.gov/timeseries/CUUR0000SA0L1E?output_view=pct_12mths",
+  "sample_table_index": 1,
+  "header_signature": [
+    "year",
+    "jan",
+    "feb",
+    "mar",
+    "apr",
+    "may",
+    "jun",
+    "jul",
+    "aug",
+    "sep",
+    "oct",
+    "nov",
+    "dec",
+    "half1",
+    "half2"
+  ],
+  "column_count": 15,
+  "has_inferred_headers": false,
+  "selected_columns": [
+    {
+      "source_index": 0,
+      "source_name": "Year",
+      "output_label": "Year"
+    },
+    {
+      "source_index": 1,
+      "source_name": "Jan",
+      "output_label": "Jan"
+    },
+    {
+      "source_index": 2,
+      "source_name": "Feb",
+      "output_label": "Feb"
+    },
+    {
+      "source_index": 3,
+      "source_name": "Mar",
+      "output_label": "Mar"
+    },
+    {
+      "source_index": 4,
+      "source_name": "Apr",
+      "output_label": "Apr"
+    },
+    {
+      "source_index": 5,
+      "source_name": "May",
+      "output_label": "May"
+    },
+    {
+      "source_index": 6,
+      "source_name": "Jun",
+      "output_label": "Jun"
+    },
+    {
+      "source_index": 7,
+      "source_name": "Jul",
+      "output_label": "Jul"
+    },
+    {
+      "source_index": 8,
+      "source_name": "Aug",
+      "output_label": "Aug"
+    },
+    {
+      "source_index": 9,
+      "source_name": "Sep",
+      "output_label": "Sep"
+    },
+    {
+      "source_index": 10,
+      "source_name": "Oct",
+      "output_label": "Oct"
+    },
+    {
+      "source_index": 11,
+      "source_name": "Nov",
+      "output_label": "Nov"
+    },
+    {
+      "source_index": 12,
+      "source_name": "Dec",
+      "output_label": "Dec"
+    },
+    {
+      "source_index": 13,
+      "source_name": "HALF1",
+      "output_label": "HALF1"
+    },
+    {
+      "source_index": 14,
+      "source_name": "HALF2",
+      "output_label": "HALF2"
+    }
+  ]
+}

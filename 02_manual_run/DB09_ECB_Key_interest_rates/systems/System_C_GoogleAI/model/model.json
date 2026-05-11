@@ -1,0 +1,12 @@
+{
+    "table_index": 0,
+    "column_mapping": {
+        "0": "1",
+        "1": "2",
+        "2": "3",
+        "3": "4",
+        "4": "5",
+        "5": "6"
+    },
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+}

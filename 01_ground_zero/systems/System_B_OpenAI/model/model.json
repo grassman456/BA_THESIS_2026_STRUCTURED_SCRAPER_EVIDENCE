@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sample_url": "http://localhost:8080/gz01_sample.html",
+  "sample_table_index": 0,
+  "header_signature": [
+    "eu_member_state",
+    "gdp_eur_millions",
+    "gdp_per_capita_eur"
+  ],
+  "column_count": 3,
+  "has_inferred_headers": false,
+  "selected_columns": [
+    {
+      "source_index": 0,
+      "source_name": "EU_Member_State",
+      "output_label": "EU_Member_State"
+    },
+    {
+      "source_index": 1,
+      "source_name": "GDP_EUR_Millions",
+      "output_label": "GDP_EUR_Millions"
+    },
+    {
+      "source_index": 2,
+      "source_name": "GDP_per_Capita_EUR",
+      "output_label": "GDP_per_Capita_EUR"
+    }
+  ]
+}

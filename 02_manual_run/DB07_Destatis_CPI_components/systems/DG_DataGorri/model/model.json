@@ -1,0 +1,39 @@
+{
+    "tables": [
+        {
+            "tableIndex": 3,
+            "isRepetitive": true,
+            "toScrape": [
+                {
+                    "type": "Text",
+                    "col_index": 0,
+                    "label": "1.0"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 1,
+                    "label": "1.1"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 2,
+                    "label": "1.2"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 3,
+                    "label": "1.3"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 4,
+                    "label": "1.4"
+                }
+            ]
+        }
+    ],
+    "lists": [],
+    "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Tabellen/Verbraucherpreise-12Kategorien.html",
+    "timestamp": 1777735909.4350326,
+    "datetime": "2026-05-02 17:31:49"
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "sample_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RWTC&f=W",
+  "sample_table_index": 0,
+  "header_signature": [
+    "view history: daily weekly monthly annual download data (xls file)"
+  ],
+  "column_count": 1,
+  "has_inferred_headers": true,
+  "selected_columns": [
+    {
+      "source_index": 0,
+      "source_name": "View History: Daily Weekly Monthly Annual Download Data (XLS File)",
+      "output_label": "View History: Weekly Monthly Annual Download Data (XLS File)"
+    }
+  ]
+}

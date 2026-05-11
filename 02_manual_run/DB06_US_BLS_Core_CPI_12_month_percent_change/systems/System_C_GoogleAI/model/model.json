@@ -1,0 +1,21 @@
+{
+    "table_index": 1,
+    "column_mapping": {
+        "0": "Year",
+        "1": "Jan",
+        "2": "Feb",
+        "3": "Mar",
+        "4": "Apr",
+        "5": "May",
+        "6": "Jun",
+        "7": "Jul",
+        "8": "Aug",
+        "9": "Sep",
+        "10": "Oct",
+        "11": "Nov",
+        "12": "Dec",
+        "13": "HALF1",
+        "14": "HALF2"
+    },
+    "url": "https://data.bls.gov/timeseries/CUUR0000SA0L1E?output_view=pct_12mths"
+}

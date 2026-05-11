@@ -1,0 +1,84 @@
+{
+    "tables": [
+        {
+            "tableIndex": 1,
+            "isRepetitive": true,
+            "toScrape": [
+                {
+                    "type": "Text",
+                    "col_index": 0,
+                    "label": "Jan"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 1,
+                    "label": "Feb"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 2,
+                    "label": "Mar"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 3,
+                    "label": "Apr"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 4,
+                    "label": "May"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 5,
+                    "label": "Jun"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 6,
+                    "label": "Jul"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 7,
+                    "label": "Aug"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 8,
+                    "label": "Sep"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 9,
+                    "label": "Oct"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 10,
+                    "label": "Nov"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 11,
+                    "label": "Dec"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 12,
+                    "label": "HALF1"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 13,
+                    "label": "HALF2"
+                }
+            ]
+        }
+    ],
+    "lists": [],
+    "url": "https://data.bls.gov/timeseries/CUUR0000SA0L1E?output_view=pct_12mths",
+    "timestamp": 1777734420.2925012,
+    "datetime": "2026-05-02 17:07:00"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "DB07_model.json",
+  "selected_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "output_labels": [
+    "Jahr, Monat",
+    "Verbraucherpreisindex insgesamt",
+    "Nahrungsmittel und alkoholfreie Getränke 01",
+    "Alkoholische Getränke und Tabakwaren 02",
+    "Bekleidung und Schuhe 03",
+    "Wohnung, Wasser, Strom, Gas und andere Brennstoffe 04"
+  ],
+  "table_selector_hint": ".wide",
+  "original_headers": [
+    "Jahr, Monat",
+    "Verbraucherpreisindex insgesamt",
+    "Nahrungsmittel und alkoholfreie Getränke 01",
+    "Alkoholische Getränke und Tabakwaren 02",
+    "Bekleidung und Schuhe 03",
+    "Wohnung, Wasser, Strom, Gas und andere Brennstoffe 04"
+  ],
+  "original_column_count": 6
+}

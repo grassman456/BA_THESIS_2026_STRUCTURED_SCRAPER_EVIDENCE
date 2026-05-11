@@ -1,0 +1,15 @@
+{
+    "table_index": 0,
+    "column_mapping": {
+        "0": "Energy",
+        "1": "Price",
+        "2": "Day",
+        "3": "%",
+        "4": "Weekly",
+        "5": "Monthly",
+        "6": "YTD",
+        "7": "YoY",
+        "8": "Date"
+    },
+    "url": "https://tradingeconomics.com/commodities"
+}

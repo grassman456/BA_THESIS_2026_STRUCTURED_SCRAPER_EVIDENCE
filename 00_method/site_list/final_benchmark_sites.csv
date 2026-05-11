@@ -1,0 +1,10 @@
+site_id,institution,topic,tier,source_url,extraction_target,target_columns_or_rows
+DB01,LiveCharts,Brent oil historical prices,Easy,https://www.livecharts.co.uk/futures_commodities/brent_oil_prices_historical.php,"Brent oil historical table","Date; Close"
+DB02,TradingEconomics,Food inflation Europe,Easy,https://tradingeconomics.com/country-list/food-inflation?continent=europe,"European food inflation country table","Country; Last; Previous; Reference; Unit"
+DB03,TradingEconomics,Food inflation Americas,Easy,https://tradingeconomics.com/country-list/food-inflation?continent=america,"Americas food inflation country table","Country; Last; Previous; Reference; Unit"
+DB04,U.S. EIA,Weekly diesel retail price history,Medium,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W,"Weekly U.S. No. 2 diesel retail price history","Year-Month; Week 1-5 End Date and Value"
+DB05,U.S. EIA,Weekly WTI crude oil spot price history,Medium,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RWTC&f=W,"Weekly Cushing OK WTI spot price history","Year-Month; Week 1-5 End Date and Value"
+DB06,U.S. BLS,Core CPI 12-month percent change,Medium,https://data.bls.gov/timeseries/CUUR0000SA0L1E?output_view=pct_12mths,"BLS 12-month percent-change table","Year; Jan-Dec percent change"
+DB07,DE Destatis,CPI components,Hard,https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Tabellen/Verbraucherpreise-12Kategorien.html,"12-category German CPI breakdown","Category; index value; year-on-year change"
+DB08,TradingEconomics,Commodities overview,Medium,https://tradingeconomics.com/commodities,"Selected Energy commodities overview section","Commodity; Price; Day; Weekly; Monthly; YoY"
+DB09,ECB,Key interest rates,Hard,https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html,"Official ECB rate history","Date; Main refinancing rate"

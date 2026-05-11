@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sample_url": "https://tradingeconomics.com/country-list/food-inflation?continent=europe",
+  "sample_table_index": 0,
+  "header_signature": [
+    "country",
+    "last",
+    "previous",
+    "reference",
+    "unit"
+  ],
+  "column_count": 5,
+  "has_inferred_headers": false,
+  "selected_columns": [
+    {
+      "source_index": 0,
+      "source_name": "Country",
+      "output_label": "Country"
+    },
+    {
+      "source_index": 1,
+      "source_name": "Last",
+      "output_label": "Last"
+    },
+    {
+      "source_index": 2,
+      "source_name": "Previous",
+      "output_label": "Previous"
+    },
+    {
+      "source_index": 3,
+      "source_name": "Reference",
+      "output_label": "Reference"
+    },
+    {
+      "source_index": 4,
+      "source_name": "Unit",
+      "output_label": "Unit"
+    }
+  ]
+}

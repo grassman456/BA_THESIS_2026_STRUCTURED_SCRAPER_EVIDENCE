@@ -1,0 +1,20 @@
+{
+  "name": "gzmodel.json",
+  "selected_columns": [
+    0,
+    1,
+    2
+  ],
+  "output_labels": [
+    "EU_Member_State",
+    "GDP_EUR_Millions",
+    "GDP_per_Capita_EUR"
+  ],
+  "table_selector_hint": "#gz01-eurostat-gdp",
+  "original_headers": [
+    "EU_Member_State",
+    "GDP_EUR_Millions",
+    "GDP_per_Capita_EUR"
+  ],
+  "original_column_count": 3
+}

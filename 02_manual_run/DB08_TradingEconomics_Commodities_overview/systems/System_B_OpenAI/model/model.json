@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "sample_url": "https://tradingeconomics.com/commodities",
+  "sample_table_index": 0,
+  "header_signature": [
+    "energy",
+    "price",
+    "day",
+    "%",
+    "weekly",
+    "monthly",
+    "ytd",
+    "yoy",
+    "date"
+  ],
+  "column_count": 9,
+  "has_inferred_headers": false,
+  "selected_columns": [
+    {
+      "source_index": 0,
+      "source_name": "Energy",
+      "output_label": "Energy"
+    },
+    {
+      "source_index": 1,
+      "source_name": "Price",
+      "output_label": "Price"
+    },
+    {
+      "source_index": 2,
+      "source_name": "Day",
+      "output_label": "Day"
+    },
+    {
+      "source_index": 3,
+      "source_name": "%",
+      "output_label": "%"
+    },
+    {
+      "source_index": 4,
+      "source_name": "Weekly",
+      "output_label": "Weekly"
+    },
+    {
+      "source_index": 5,
+      "source_name": "Monthly",
+      "output_label": "Monthly"
+    },
+    {
+      "source_index": 6,
+      "source_name": "YTD",
+      "output_label": "YTD"
+    },
+    {
+      "source_index": 7,
+      "source_name": "YoY",
+      "output_label": "YoY"
+    },
+    {
+      "source_index": 8,
+      "source_name": "Date",
+      "output_label": "Date"
+    }
+  ]
+}

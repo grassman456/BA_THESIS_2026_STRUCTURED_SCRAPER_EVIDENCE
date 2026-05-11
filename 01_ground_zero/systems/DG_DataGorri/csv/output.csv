@@ -1,0 +1,12 @@
+EU_Member_State,GDP_EUR_Millions,GDP_per_Capita_EUR,from_url
+Germany,4328970,51830,http://localhost:8080/gz01_sample.html
+France,2919900,42590,http://localhost:8080/gz01_sample.html
+Italy,2202031,37350,http://localhost:8080/gz01_sample.html
+Spain,1594330,32630,http://localhost:8080/gz01_sample.html
+Netherlands,1121543,62330,http://localhost:8080/gz01_sample.html
+Poland,852230,22710,http://localhost:8080/gz01_sample.html
+Belgium,619914,52310,http://localhost:8080/gz01_sample.html
+Austria,494088,53830,http://localhost:8080/gz01_sample.html
+Greece,236736,22480,http://localhost:8080/gz01_sample.html
+Portugal,289784,27100,http://localhost:8080/gz01_sample.html
+

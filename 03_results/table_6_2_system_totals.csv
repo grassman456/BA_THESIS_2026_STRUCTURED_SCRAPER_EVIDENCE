@@ -1,0 +1,5 @@
+"system","total","mean","limitation"
+"DG","22","2.44","DB01 live-site compatibility failure and missing row-key labels on DB06 and DB07"
+"A","23","2.56","EIA table structure differs from target format on DB04 and DB05; DB09 omits part of target structure"
+"B","22","2.44","Page furniture or title-only output on DB04 and DB05"
+"C","20","2.22","No CSV on DB04 and DB05; recurring duplicated header rows"

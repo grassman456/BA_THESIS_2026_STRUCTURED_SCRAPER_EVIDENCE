@@ -1,0 +1,23 @@
+{
+  "name": "DB09_model.json",
+  "selected_columns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "output_labels": [
+    "Date (with effect from)",
+    "Deposit facility",
+    "Main refinancing operations",
+    "Marginal lending facility"
+  ],
+  "table_selector_hint": "",
+  "original_headers": [
+    "Date (with effect from)",
+    "Deposit facility",
+    "Main refinancing operations",
+    "Marginal lending facility"
+  ],
+  "original_column_count": 4
+}

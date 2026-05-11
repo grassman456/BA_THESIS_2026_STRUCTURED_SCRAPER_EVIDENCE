@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "sample_url": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Tabellen/Verbraucherpreise-12Kategorien.html#236118",
+  "sample_table_index": 2,
+  "header_signature": [
+    "jahr, monat",
+    "verbraucherpreisindex insgesamt",
+    "freizeit, unter- haltung und kultur 09",
+    "bildungswesen 10",
+    "gastst\u00e4tten und- beherbergungs- dienstleistungen 11",
+    "andere waren- und dienst- leistungen 12",
+    "column 7"
+  ],
+  "column_count": 7,
+  "has_inferred_headers": false,
+  "selected_columns": [
+    {
+      "source_index": 0,
+      "source_name": "Jahr, Monat",
+      "output_label": "Jahr, Monat"
+    },
+    {
+      "source_index": 1,
+      "source_name": "Verbraucherpreisindex insgesamt",
+      "output_label": "Verbraucherpreisindex insgesamt"
+    },
+    {
+      "source_index": 2,
+      "source_name": "Freizeit, Unter- haltung und Kultur 09",
+      "output_label": "Freizeit, Unter- haltung und Kultur 09"
+    },
+    {
+      "source_index": 3,
+      "source_name": "Bildungswesen 10",
+      "output_label": "Bildungswesen 10"
+    },
+    {
+      "source_index": 4,
+      "source_name": "Gastst\u00e4tten und- Beherbergungs- dienstleistungen 11",
+      "output_label": "Gastst\u00e4tten und- Beherbergungs- dienstleistungen 11"
+    },
+    {
+      "source_index": 5,
+      "source_name": "Andere Waren- und Dienst- leistungen 12",
+      "output_label": "Andere Waren- und Dienst- leistungen 12"
+    },
+    {
+      "source_index": 6,
+      "source_name": "Column 7",
+      "output_label": "Column 7"
+    }
+  ]
+}

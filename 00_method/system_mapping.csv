@@ -1,0 +1,5 @@
+"Label","Folder","Display","Role"
+"DG","DG_DataGorri","DataGorri baseline","pre-AI baseline"
+"A","System_A_Anthropic","Anthropic Generated Scraper","AI-generated scraper"
+"B","System_B_OpenAI","OpenAI Generated Scraper","AI-generated scraper"
+"C","System_C_GoogleAI","GoogleAI Generated Scraper","AI-generated scraper"

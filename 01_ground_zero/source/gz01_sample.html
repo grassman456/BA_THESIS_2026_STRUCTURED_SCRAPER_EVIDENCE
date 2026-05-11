@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GZ01 Calibration - Eurostat GDP (2024)</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --head-bg: #0b3a6b;
+      --head-fg: #ffffff;
+      --row-alt: #f8fafc;
+    }
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      color: var(--ink);
+      max-width: 980px;
+      margin: 32px auto;
+      padding: 0 16px;
+      line-height: 1.45;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.55rem;
+    }
+    p {
+      margin: 8px 0;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      border: 1px solid var(--border);
+    }
+    caption {
+      text-align: left;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    thead th {
+      background: var(--head-bg);
+      color: var(--head-fg);
+      padding: 10px 12px;
+      text-align: left;
+      border: 1px solid #0a2e56;
+    }
+    tbody td {
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+    }
+    tbody tr:nth-child(even) td {
+      background: var(--row-alt);
+    }
+    .footnote {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <h1>GZ01 Calibration - Eurostat GDP Sample (EU Member States)</h1>
+  <p class="meta">
+    Source datasets: Eurostat <code>nama_10_gdp</code> (GDP, current prices, million euro)
+    and <code>nama_10_pc</code> (GDP per capita, current prices, euro per capita).
+  </p>
+  <p class="meta">
+    Snapshot parameters: <code>freq=A</code>, <code>na_item=B1GQ</code>, <code>time=2024</code>.
+    API dataset update timestamp: <code>2026-04-21T23:00:00+0200</code>.
+  </p>
+  <p>
+    This page intentionally contains one static HTML table with exactly three columns and ten rows
+    for reproducible GZ01 extraction calibration.
+  </p>
+
+  <table id="gz01-eurostat-gdp">
+    <caption>GDP and GDP per Capita (2024, selected EU member states)</caption>
+    <thead>
+      <tr>
+        <th>EU_Member_State</th>
+        <th>GDP_EUR_Millions</th>
+        <th>GDP_per_Capita_EUR</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Germany</td><td>4328970</td><td>51830</td></tr>
+      <tr><td>France</td><td>2919900</td><td>42590</td></tr>
+      <tr><td>Italy</td><td>2202031</td><td>37350</td></tr>
+      <tr><td>Spain</td><td>1594330</td><td>32630</td></tr>
+      <tr><td>Netherlands</td><td>1121543</td><td>62330</td></tr>
+      <tr><td>Poland</td><td>852230</td><td>22710</td></tr>
+      <tr><td>Belgium</td><td>619914</td><td>52310</td></tr>
+      <tr><td>Austria</td><td>494088</td><td>53830</td></tr>
+      <tr><td>Greece</td><td>236736</td><td>22480</td></tr>
+      <tr><td>Portugal</td><td>289784</td><td>27100</td></tr>
+    </tbody>
+  </table>
+
+  <p class="footnote">
+    GZ01 | Benchmark calibration | Generated 2026-04-22 | 1 table | 3 columns | 10 rows
+  </p>
+</body>
+</html>

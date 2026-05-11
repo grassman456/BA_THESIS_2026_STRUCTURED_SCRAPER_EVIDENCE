@@ -1,0 +1,9 @@
+{
+    "table_index": 0,
+    "column_mapping": {
+        "0": "EU_Member_State",
+        "1": "GDP_EUR_Millions",
+        "2": "GDP_per_Capita_EUR"
+    },
+    "url": "http://localhost:8080/gz01_sample.html"
+}

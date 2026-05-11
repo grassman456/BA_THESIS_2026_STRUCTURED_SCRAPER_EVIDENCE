@@ -1,0 +1,38 @@
+{
+  "name": "DB08_model.json",
+  "selected_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "output_labels": [
+    "Energy",
+    "Price",
+    "Day",
+    "%",
+    "Weekly",
+    "Monthly",
+    "YTD",
+    "YoY",
+    "Date"
+  ],
+  "table_selector_hint": "#commodity-390812807 .table-390812807.table.table-hover.table-striped.table-heatmap",
+  "original_headers": [
+    "Energy",
+    "Price",
+    "Day",
+    "%",
+    "Weekly",
+    "Monthly",
+    "YTD",
+    "YoY",
+    "Date"
+  ],
+  "original_column_count": 9
+}

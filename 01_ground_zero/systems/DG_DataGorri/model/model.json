@@ -1,0 +1,29 @@
+{
+    "tables": [
+        {
+            "tableIndex": 0,
+            "isRepetitive": true,
+            "toScrape": [
+                {
+                    "type": "Text",
+                    "col_index": 0,
+                    "label": "EU_Member_State"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 1,
+                    "label": "GDP_EUR_Millions"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 2,
+                    "label": "GDP_per_Capita_EUR"
+                }
+            ]
+        }
+    ],
+    "lists": [],
+    "url": "http://localhost:8080/gz01_sample.html",
+    "timestamp": 1777666610.187238,
+    "datetime": "2026-05-01 22:16:50"
+}

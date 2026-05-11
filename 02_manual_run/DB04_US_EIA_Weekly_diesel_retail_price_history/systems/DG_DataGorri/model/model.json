@@ -1,0 +1,69 @@
+{
+    "tables": [
+        {
+            "tableIndex": 1,
+            "isRepetitive": true,
+            "toScrape": [
+                {
+                    "type": "Text",
+                    "col_index": 0,
+                    "label": "Year_Month"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 1,
+                    "label": "WK1End_Date"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 2,
+                    "label": "ValueWK1"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 3,
+                    "label": "WK2End_Date"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 4,
+                    "label": "ValueWK2"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 5,
+                    "label": "WK3End_Date"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 6,
+                    "label": "ValueWK3"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 7,
+                    "label": "WK4End_Date"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 8,
+                    "label": "ValueWK4"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 9,
+                    "label": "WK5End_Date"
+                },
+                {
+                    "type": "Text",
+                    "col_index": 10,
+                    "label": "ValueWK5"
+                }
+            ]
+        }
+    ],
+    "lists": [],
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+    "timestamp": 1777731178.7246697,
+    "datetime": "2026-05-02 16:12:58"
+}

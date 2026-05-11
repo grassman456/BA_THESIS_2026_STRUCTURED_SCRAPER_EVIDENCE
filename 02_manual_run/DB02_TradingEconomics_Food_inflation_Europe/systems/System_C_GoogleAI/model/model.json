@@ -1,0 +1,11 @@
+{
+    "table_index": 0,
+    "column_mapping": {
+        "0": "COUNTRY",
+        "1": "LAST",
+        "2": "PREVIOUS",
+        "3": "REFERENCE",
+        "4": "UNIT"
+    },
+    "url": "https://tradingeconomics.com/country-list/food-inflation?continent=europe"
+}

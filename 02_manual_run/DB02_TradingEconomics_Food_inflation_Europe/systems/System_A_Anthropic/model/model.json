@@ -1,0 +1,26 @@
+{
+  "name": "DB02_Model.json",
+  "selected_columns": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "output_labels": [
+    "Country",
+    "Last",
+    "Previous",
+    "Reference",
+    "Unit"
+  ],
+  "table_selector_hint": ".table.table-hover.table-striped.table-heatmap",
+  "original_headers": [
+    "Country",
+    "Last",
+    "Previous",
+    "Reference",
+    "Unit"
+  ],
+  "original_column_count": 5
+}

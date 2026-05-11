@@ -1,0 +1,13 @@
+{
+    "table_index": 3,
+    "column_mapping": {
+        "0": "Jahr, Monat",
+        "1": "Verbraucherpreisindex insgesamt",
+        "2": "Nahrungsmittel und alkoholfreie Getr\u00e4nke 01",
+        "3": "Alkoholische Getr\u00e4nke und Tabakwaren 02",
+        "4": "Bekleidung und Schuhe 03",
+        "5": "Wohnung, Wasser, Strom, Gas und andere Brennstoffe 04",
+        "6": "X"
+    },
+    "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Tabellen/Verbraucherpreise-12Kategorien.html"
+}

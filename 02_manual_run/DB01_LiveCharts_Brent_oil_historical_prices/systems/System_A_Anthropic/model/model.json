@@ -1,0 +1,14 @@
+{
+  "name": "DB01_Model.json",
+  "selected_columns": [
+    0,
+    4
+  ],
+  "output_labels": [
+    "DATE",
+    "BRENT_CLOSE"
+  ],
+  "table_selector_hint": ".stats",
+  "original_headers": [],
+  "original_column_count": 5
+}

@@ -1,0 +1,8 @@
+{
+    "table_index": 0,
+    "column_mapping": {
+        "0": "DATE",
+        "4": "BRENT_CLOSE"
+    },
+    "url": "https://www.livecharts.co.uk/futures_commodities/brent_oil_prices_historical.php"
+}
